@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.ravens.hotbar_addon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "ravens_hotbar_addon.refmap.json",
+  "client": [
+    "ManaBarRendererMixin",
+    "StaminaBarRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
